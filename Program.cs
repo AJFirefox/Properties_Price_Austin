@@ -16,6 +16,7 @@
             car2.Make = "Honda";
             car2.Model = "Civic";
 
+            // Printing out
             Console.WriteLine("Car 2: Make = " + car2.Make + ", Model = " + car2.Model);
         }
     }
